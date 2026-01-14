@@ -13,7 +13,7 @@
 Me chamo Victor Ribeiro, tenho 25 anos e sou natural do Piauí. Concluí o ensino médio no Marista champagnat, Atualmente, estou cursando Análise e Desenvolvimento de Sistemas. trabalho com Designer, fotografia, UX designer & Marketing, gosto de tocar guitarra, treinar e me aventurar na estrada! sou autodidata e gosto de aprender e proporcionar soluções.
 
 
-- ☕ **Backend:** Javaescript e Python
+- ☕ **Backend:** javascript e Python
 - ⚛️ **Frontend:** Criação de interfaces Pixel-Perfect com **React, Next.js e TypeScript**.
 - 🎨 **Design:** UX/UI com foco em Design Systems (Figma).
 - ⚙️ **Engenharia:** Automação de processos com **Python.
